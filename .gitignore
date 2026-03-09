@@ -1,0 +1,9 @@
+backend/.env
+.env
+*.env
+*.log
+*.out
+*.err
+node_modules/
+dist/
+build/
